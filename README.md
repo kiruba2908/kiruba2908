@@ -1,4 +1,4 @@
-##Hi there! 👋 I'm Kiruba
+Hi there! 👋 I'm Kiruba
 
 ### Electronics & Communication Engineering Graduate | Embedded Systems | IoT | Hardware Design
 

@@ -38,8 +38,8 @@ I'm interested in exploring Embedded Hardware Design, PCB Development, and Semic
 ### 📫 Connect With Me
 
 - GitHub: https://github.com/kiruba2908
-- LinkedIn: Add your LinkedIn profile link.
-- Email: Add your professional email address.
+- LinkedIn: https://www.linkedin.com/in/kiruba-n-2a72b3369
+- Email: kirubamohana2908@gmail.com
 
 ---
 

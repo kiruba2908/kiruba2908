@@ -6,7 +6,7 @@ I'm an Electronics and Communication Engineering graduate passionate about devel
 
 I'm interested in exploring Embedded Hardware Design, PCB Development, and Semiconductor Technologies while continuously improving my technical skills.
 
-### 🔧 Technical Skills
+### ⚫ Technical Skills
 
 - **Programming:** C (Basic), Python
 - **Embedded Systems:** ESP32, Microcontrollers, IoT
@@ -14,7 +14,7 @@ I'm interested in exploring Embedded Hardware Design, PCB Development, and Semic
 - **Computer Vision:** Python, OpenCV, MediaPipe
 - **Tools:** Arduino IDE, ThingSpeak, GitHub
 
-### 🚀 Engineering Projects
+### ⚫ Engineering Projects
 
 1. **Real-Time Teleoperated Robotic Arm Using Hand Gestures**
    - Hand gesture-controlled robotic arm using ESP32 and MPU6050.
@@ -35,7 +35,7 @@ I'm interested in exploring Embedded Hardware Design, PCB Development, and Semic
 - NPTEL Certification – Introduction to IoT.
 - Embedded Systems Internship – Strydo Academy.
 
-### 📫 Connect With Me
+### 🔗 Connect With Me
 
 - GitHub: https://github.com/kiruba2908
 - LinkedIn: https://www.linkedin.com/in/kiruba-n-2a72b3369
